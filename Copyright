@@ -1,0 +1,384 @@
+1. Copyright (c) 2026 BlueC++ Team
+2. Project: BlueC++ for ProgrTemple Website
+3. All rights reserved.
+4. This document defines ownership and usage rules.
+5. BlueC++ is a development team under ProgrTemple.
+6. This project is created for learning and development.
+7. The codebase is protected under copyright law.
+8. Unauthorized use is strictly prohibited.
+9. This license applies worldwide.
+10. This applies to all versions of the project.
+
+11. BlueC++ owns all original source code.
+12. BlueC++ owns all design structures.
+13. BlueC++ owns all UI/UX components.
+14. BlueC++ owns all documentation.
+15. BlueC++ owns all project assets.
+16. No part of this project is public domain.
+17. No part may be reused without permission.
+18. Ownership remains with BlueC++ Team.
+19. Rights are reserved in full.
+20. Legal protection applies automatically.
+
+21. This project is intended for education.
+22. This project supports developer learning.
+23. This project encourages responsible coding.
+24. This project is not for unauthorized copying.
+25. This project is not for resale.
+26. This project is not for redistribution.
+27. This project is not for commercial cloning.
+28. Respect for creators is required.
+29. Respect for intellectual property is required.
+30. Respect for software effort is required.
+
+31. You may view the code freely.
+32. You may study the structure.
+33. You may learn from logic patterns.
+34. You may analyze implementation ideas.
+35. You may improve your own projects using knowledge.
+36. You may not copy full modules.
+37. You may not republish code as your own.
+38. You may not remove ownership notices.
+39. You may not disguise original authorship.
+40. You may not sell this project.
+
+41. Educational use is encouraged.
+42. Educational use must remain non-commercial.
+43. Educational use must include credit.
+44. Educational use must be limited in scope.
+45. Educational use must not replace original work.
+46. Inspiration is allowed.
+47. Replication is not allowed.
+48. Derivative works require permission.
+49. Redistribution requires permission.
+50. Commercial usage requires approval.
+
+51. BlueC++ maintains full legal rights.
+52. BlueC++ may update this license anytime.
+53. BlueC++ may revoke permissions if abused.
+54. BlueC++ may request takedowns.
+55. BlueC++ may enforce rights legally.
+56. Violations may lead to action.
+57. Legal protection is active.
+58. Copyright infringement is not tolerated.
+59. Misuse will be addressed.
+60. Respect is expected from all users.
+
+61. This project is provided “as is.”
+62. No warranties are expressed or implied.
+63. No guarantee of performance is given.
+64. No guarantee of accuracy is given.
+65. No guarantee of stability is given.
+66. No guarantee of compatibility is given.
+67. No guarantee of fitness for purpose is given.
+68. Users accept all risks.
+69. Users assume responsibility.
+70. Users must test independently.
+
+71. BlueC++ is not liable for damages.
+72. BlueC++ is not liable for data loss.
+73. BlueC++ is not liable for system issues.
+74. BlueC++ is not liable for misuse.
+75. BlueC++ is not liable for third-party integration issues.
+76. BlueC++ is not liable for deployment problems.
+77. BlueC++ is not liable for modification results.
+78. BlueC++ is not liable for external use.
+79. BlueC++ is not liable for indirect damage.
+80. Liability is fully disclaimed.
+
+81. This project respects open learning principles.
+82. This project respects developer communities.
+83. This project respects fair usage ethics.
+84. This project respects original authorship.
+85. This project respects intellectual property laws.
+86. This project discourages plagiarism.
+87. This project discourages cloning.
+88. This project discourages unauthorized forks.
+89. This project discourages commercial misuse.
+90. This project encourages innovation.
+
+91. Attribution to BlueC++ is appreciated.
+92. Attribution should be clear and visible.
+93. Attribution should not be removed.
+94. Attribution should not be hidden.
+95. Attribution should not be altered.
+96. Credit strengthens developer ethics.
+97. Credit supports open learning.
+98. Credit acknowledges effort.
+99. Credit is part of respect.
+100. Credit is part of fair usage.
+
+101. Permission requests must be written.
+102. Permission requests must be explicit.
+103. Permission requests must be approved.
+104. Permission requests must be documented.
+105. Unauthorized permission is invalid.
+106. Verbal permission is not sufficient.
+107. Only written approval is valid.
+108. BlueC++ controls all permissions.
+109. ProgrTemple may mediate requests.
+110. Collaboration is optional.
+
+111. Commercial use includes monetization.
+112. Commercial use includes SaaS integration.
+113. Commercial use includes selling derivatives.
+114. Commercial use includes paid redistribution.
+115. Commercial use requires licensing.
+116. Commercial use requires agreement.
+117. Commercial use requires approval.
+118. Commercial use is restricted.
+119. Commercial rights are not granted by default.
+120. Commercial rights are reserved.
+
+121. Modification of code is restricted.
+122. Modified versions remain protected.
+123. Forked projects must comply.
+124. Forked projects require permission.
+125. Forks must retain credit.
+126. Forks must not misrepresent origin.
+127. Forks must not remove notices.
+128. Forks must respect restrictions.
+129. Forking does not transfer ownership.
+130. Forking does not grant rights.
+
+131. Redistribution in any form is restricted.
+132. Uploading to repositories is restricted.
+133. Sharing full code is restricted.
+134. Sharing modified code is restricted.
+135. Sharing partial code requires credit.
+136. Sharing requires permission.
+137. Publishing requires authorization.
+138. Hosting requires authorization.
+139. Mirroring is prohibited.
+140. Republishing is prohibited.
+
+141. This license protects creative work.
+142. This license protects team effort.
+143. This license protects digital assets.
+144. This license protects software identity.
+145. This license protects branding.
+146. This license protects reputation.
+147. This license protects integrity.
+148. This license protects originality.
+149. This license protects innovation.
+150. This license protects contribution.
+
+151. BlueC++ represents teamwork.
+152. BlueC++ represents learning culture.
+153. BlueC++ represents development growth.
+154. BlueC++ represents coding discipline.
+155. BlueC++ represents structured design.
+156. BlueC++ represents modern web thinking.
+157. BlueC++ represents educational intent.
+158. BlueC++ represents technical creativity.
+159. BlueC++ represents collaboration spirit.
+160. BlueC++ represents continuous improvement.
+
+161. Users must follow ethical coding practices.
+162. Users must avoid plagiarism.
+163. Users must avoid misrepresentation.
+164. Users must respect authorship.
+165. Users must respect licenses.
+166. Users must respect boundaries.
+167. Users must respect permissions.
+168. Users must respect restrictions.
+169. Users must respect originality.
+170. Users must respect effort.
+
+171. This document may be updated.
+172. Updates take effect immediately.
+173. Previous versions may become obsolete.
+174. Users should review updates regularly.
+175. Continued use implies acceptance.
+176. Acceptance is automatic upon use.
+177. Disagreement requires cessation of use.
+178. Cessation means stopping usage.
+179. No compensation is required for changes.
+180. Changes are at BlueC++ discretion.
+
+181. Severability applies to all clauses.
+182. If one clause is invalid, others remain.
+183. Invalidity does not void license.
+184. Legal enforceability remains intact.
+185. Jurisdiction laws may apply.
+186. Local laws may supplement this license.
+187. International laws may apply.
+188. Enforcement may vary by region.
+189. BlueC++ retains global rights.
+190. Rights are universally protected.
+
+191. Trademarks of BlueC++ remain protected.
+192. Branding elements are not transferable.
+193. Name usage requires permission.
+194. Logo usage requires permission.
+195. Identity misuse is prohibited.
+196. Misleading association is prohibited.
+197. False affiliation is prohibited.
+198. Impersonation is prohibited.
+199. Identity theft is prohibited.
+200. Brand protection is enforced.
+
+201. Security of project must be respected.
+202. Attempts to exploit code are prohibited.
+203. Reverse engineering for misuse is prohibited.
+204. Tampering with attribution is prohibited.
+205. Tampering with ownership is prohibited.
+206. Unauthorized access is prohibited.
+207. Exploitation is strictly forbidden.
+208. Harmful usage is forbidden.
+209. Malicious modification is forbidden.
+210. Abuse of code is forbidden.
+
+211. Community respect is required.
+212. Developer respect is required.
+213. Team respect is required.
+214. Open learning is encouraged responsibly.
+215. Collaboration is welcomed with permission.
+216. Innovation is encouraged ethically.
+217. Sharing knowledge is encouraged.
+218. Learning is encouraged.
+219. Growth is encouraged.
+220. Responsibility is required.
+
+221. This project is not a public license.
+222. This project is not MIT licensed.
+223. This project is not Apache licensed.
+224. This project is custom proprietary.
+225. This is a restricted license model.
+226. This license is enforceable.
+227. This license is binding.
+228. This license is protective.
+229. This license is intentional.
+230. This license is structured.
+
+231. BlueC++ reserves all silent rights.
+232. Rights not granted are reserved.
+233. No implied rights exist.
+234. No automatic rights exist.
+235. Rights must be explicitly granted.
+236. Silence does not imply permission.
+237. Usage does not imply ownership.
+238. Access does not imply rights.
+239. Viewing does not imply license.
+240. Learning does not imply usage rights.
+
+241. Contact is required for permission.
+242. Contact must be formal.
+243. Contact must be documented.
+244. Contact must include purpose.
+245. Contact must include scope.
+246. Contact must include duration.
+247. Contact must include usage type.
+248. Contact must be approved.
+249. Contact may be denied.
+250. Contact may require agreement.
+
+251. BlueC++ values transparency.
+252. BlueC++ values fairness.
+253. BlueC++ values creativity.
+254. BlueC++ values protection.
+255. BlueC++ values originality.
+256. BlueC++ values education.
+257. BlueC++ values collaboration.
+258. BlueC++ values respect.
+259. BlueC++ values integrity.
+260. BlueC++ values responsibility.
+
+261. This project is part of ProgrTemple ecosystem.
+262. ProgrTemple supports development education.
+263. ProgrTemple hosts learning tools.
+264. ProgrTemple encourages coding skills.
+265. ProgrTemple supports structured learning.
+266. BlueC++ contributes to this mission.
+267. BlueC++ is an independent team identity.
+268. BlueC++ operates under ProgrTemple.
+269. BlueC++ maintains creative ownership.
+270. BlueC++ retains legal control.
+
+271. Misuse will result in takedown requests.
+272. Misuse may lead to legal action.
+273. Misuse will be documented.
+274. Misuse will be reported if needed.
+275. Enforcement is active.
+276. Enforcement is continuous.
+277. Enforcement is serious.
+278. Enforcement is global.
+279. Enforcement is consistent.
+280. Enforcement is protected.
+
+281. Respect for this work is mandatory.
+282. Respect ensures continued sharing.
+283. Respect supports developers.
+284. Respect prevents misuse.
+285. Respect builds trust.
+286. Respect builds community.
+287. Respect protects creativity.
+288. Respect ensures fairness.
+289. Respect strengthens ecosystem.
+290. Respect is expected.
+
+291. Final notice applies universally.
+292. Final notice is binding.
+293. Final notice completes this license.
+294. This is the official statement.
+295. This document defines rights.
+296. This document defines limits.
+297. This document defines usage.
+298. This document defines ownership.
+299. This document defines protection.
+300. This document defines policy.
+
+301. BlueC++ Team reserves full authority.
+302. BlueC++ Team may enforce rules.
+303. BlueC++ Team may revise terms.
+304. BlueC++ Team may interpret terms.
+305. BlueC++ Team may grant permissions.
+306. BlueC++ Team may revoke permissions.
+307. BlueC++ Team may protect assets.
+308. BlueC++ Team may pursue violations.
+309. BlueC++ Team may defend rights.
+310. BlueC++ Team may collaborate selectively.
+
+311. This concludes the license terms.
+312. Users must comply fully.
+313. Non-compliance is prohibited.
+314. Compliance ensures permission.
+315. Compliance ensures legality.
+316. Compliance ensures respect.
+317. Compliance ensures fairness.
+318. Compliance ensures protection.
+319. Compliance ensures continuity.
+320. Compliance ensures trust.
+
+321. BlueC++ appreciates ethical developers.
+322. BlueC++ appreciates learners.
+323. BlueC++ appreciates contributors.
+324. BlueC++ appreciates respect for code.
+325. BlueC++ appreciates community support.
+326. BlueC++ appreciates proper usage.
+327. BlueC++ appreciates credit.
+328. BlueC++ appreciates fairness.
+329. BlueC++ appreciates responsibility.
+330. BlueC++ appreciates integrity.
+
+331. Thank you for reading this license.
+332. Thank you for respecting creators.
+333. Thank you for supporting development.
+334. Thank you for ethical usage.
+335. Thank you for protecting originality.
+336. Thank you for respecting BlueC++.
+337. Thank you for understanding restrictions.
+338. Thank you for following rules.
+339. Thank you for being responsible.
+340. Thank you for your cooperation.
+
+341. End of document.
+342. All rights remain reserved.
+343. BlueC++ Team 2026.
+344. ProgrTemple Ecosystem.
+345. Document version 1.0.
+346. No further rights granted.
+347. No exceptions beyond this text.
+348. Legal protection remains active.
+349. This document is final.
+350. © BlueC++ Team — All Rights Reserved.
